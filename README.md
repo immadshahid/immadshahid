@@ -1,219 +1,194 @@
-# 👋 Hi, I'm Immad Shahid
+# Hi 👋, I'm Immad Shahid
 
 ### AI Engineer | Data Scientist | Full-Stack Developer | Tech Entrepreneur
 
-<p align="center">
-  <a href="https://immadshahid.com">🌐 Portfolio</a>
-  &nbsp; · &nbsp;
-  <a href="https://linkedin.com/in/immadshahidpk">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:immadshahid@gmail.com">Email</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/immadshahid.ai">Instagram</a>
-</p>
----
-
-## 🧠 About Me
-
-I'm an AI Engineer and technology entrepreneur passionate about building intelligent applications, developing data-driven solutions, and turning innovative ideas into practical products.
-
-Currently working across Artificial Intelligence, Machine Learning, Generative AI, and Full-Stack Development.
-
-- 🚀 **Founder & CEO:** Building technology products through MansaiSoft.
-- 🤖 **Generative AI:** Developing LLM-powered applications, AI assistants, and RAG systems.
-- 📊 **Data Science:** Exploring data analytics, machine learning, predictive modeling, and visualization.
-- ⚙️ **MLOps & Cloud:** Working with Docker, Kubernetes, cloud platforms, and deployment workflows.
-- 💻 **Software Development:** Building web and mobile applications.
-- ✍️ **Content Creator:** Writing about AI, technology, education, and entrepreneurship.
-
-**Areas of Interest:** Generative AI · Agentic AI · LLMs · RAG · Machine Learning · MLOps · AI Infrastructure
-
----
-
-## 🛠️ Technical Skills
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,cpp,javascript,dart&theme=light](https://skillicons.dev/icons?i=python,cpp,javascript,dart\&theme=light)" />
-\</p>
-
-### Data Science & Machine Learning
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,jupyter&theme=light](https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,jupyter\&theme=light)" />
-\</p>
-
-\</td>
-\<td width="50%" valign="top">
-
-### AI & Backend Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flask,fastapi,azure&theme=light](https://skillicons.dev/icons?i=flask,fastapi,azure\&theme=light)" />
-\</p>
-
-**Focus Areas**
-
-- Large Language Models
-- Generative AI & RAG
-- Natural Language Processing
-- AI Chatbots & Assistants
-- Machine Learning Pipelines
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### Cloud & DevOps
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,firebase,linux,git&theme=light](https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,firebase,linux,git\&theme=light)" />
-\</p>
-
-\</td>
-\<td width="50%" valign="top">
-
-### Frontend & Mobile
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=flutter,react,html,css,bootstrap&theme=light](https://skillicons.dev/icons?i=flutter,react,html,css,bootstrap\&theme=light)" />
-\</p>
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## 🚀 Featured Projects
-
-A selection of projects spanning AI Engineering, Data Science, Machine Learning, and Software Development.
-
-### ⭐ Current Highlights
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 📊 InsightPulse AI
-
-**AI-Powered Business Analytics**
-
-An intelligent analytics platform that transforms business data into dashboards, forecasts, and natural-language insights.
-
-**Technologies**
-
-`Python` `FastAPI` `Flutter` `AI`
-
-\<a href="[https://github.com/immadshahid/insightpulse-ai](https://github.com/immadshahid/insightpulse-ai)">View Repository →\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### 💰 SpendWiseAI
-
-**AI-Powered Expense Tracking**
-
-A mobile application combining expense management with intelligent categorization and spending insights.
-
-**Technologies**
-
-`Flutter` `Dart` `Machine Learning`
-
-\<a href="[https://github.com/immadshahid/SpendWiseAI](https://github.com/immadshahid/SpendWiseAI)">View Repository →\</a>
-
-\</td> \</tr> \</table>
-
-### 🤖 Generative AI & Intelligent Applications
-
-[**IMPandaGPT**](https://github.com/immadshahid/IMPandaGPT)
-
-An AI-powered data analysis assistant that simplifies exploratory data analysis using Azure GPT-4, Pandas, and Streamlit.
-
-`Python` `Azure OpenAI` `GPT-4` `Pandas` `Streamlit`
-
-[**Mansaibots**](https://mansaibots.com)
-
-An AI chatbot and knowledge assistant platform focused on LLM-powered conversational experiences and Retrieval-Augmented Generation.
-
-`LLMs` `RAG` `FastAPI` `Generative AI`
-
-### 📈 Machine Learning & MLOps
-
-[**mlops-housing**](https://github.com/immadshahid/mlops-housing)
-
-Machine learning project exploring housing data and MLOps workflows.
-
-`Python` `Machine Learning` `MLOps`
-
-[**weather-mlops**](https://github.com/immadshahid/weather-mlops)
-
-Weather-focused machine learning project exploring predictive modeling and MLOps practices.
-
-`Python` `Machine Learning` `MLOps`
-
-### 📊 Data Science & Analytics
-
-[**LinkedIn Messages EDA**](https://github.com/immadshahid/LinkedIn-Messages-EDA)
-
-Exploratory data analysis of LinkedIn messaging data to uncover communication patterns and insights.
-
-`Python` `Pandas` `EDA` `Data Visualization`
-
-### 🎧 Deep Learning & Recommendation Systems
-
-[**Music Recommendation System using PyTorch**](https://github.com/immadshahid/Music-Recommendation-System-using-PyTorch)
-
-A Spotify-inspired music recommendation system exploring audio features and machine learning-based recommendations.
-
-`Python` `PyTorch` `Streamlit`
-
-### 🎮 Software Development
-
-[**Rush Hour Game**](https://github.com/immadshahid/rushhour)
-
-A console-based implementation of the classic Rush Hour puzzle game using C++.
-
-`C++` `Problem Solving` `Game Development`
-
 \<p align="center">
-&#x20; \<a href="[https://github.com/immadshahid?tab=repositories](https://github.com/immadshahid?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<a href="[https://immadshahid.com](https://immadshahid.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-immadshahid.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white](https://img.shields.io/badge/Website-immadshahid.com-0A66C2?style=for-the-badge\&logo=google-chrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/immadshahidpk](https://linkedin.com/in/immadshahidpk)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:immadshahid\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/immadshahid.ai](https://www.instagram.com/immadshahid.ai)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
 &#x20; \</a>
 \</p>
 
 ---
 
-## 📈 GitHub Analytics
+## 🧠 About Me
+
+I'm an AI Engineer, Data Scientist, and technology entrepreneur passionate about building intelligent applications, developing data-driven solutions, and exploring the intersection of Artificial Intelligence and software engineering.
+
+My interests revolve around turning emerging technologies into practical products that solve real-world problems.
+
+- 🚀 **Entrepreneurship:** Founder of MansaiSoft and building AI-powered products through Mansaibots.
+- 🤖 **Artificial Intelligence:** Developing LLM-powered applications, intelligent chatbots, and RAG-based systems.
+- 📊 **Data Science & Machine Learning:** Working with data analytics, exploratory data analysis, predictive modeling, and ML pipelines.
+- ⚙️ **MLOps & Cloud Infrastructure:** Exploring model deployment, Docker, Kubernetes, cloud platforms, and AI infrastructure.
+- 💻 **Full-Stack Development:** Building web and mobile applications using modern development frameworks.
+- 📝 **Content Creation:** Sharing insights on AI, technology, education, productivity, and entrepreneurship.
+
+💬 Feel free to reach out to discuss AI, Machine Learning, Generative AI, MLOps, or technology startups!
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 👨‍💻 Programming Languages
 
 \<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=immadshahid&show_icons=true&theme=default&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=immadshahid\&show_icons=true\&theme=default\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=immadshahid&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=immadshahid\&layout=compact\&theme=default\&hide_border=true)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,javascript,dart](https://skillicons.dev/icons?i=python,cpp,javascript,dart)" />
 \</p>
 
+### 📊 Data Science & Machine Learning
+
 \<p align="center">
-&#x20; \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=immadshahid&theme=default&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=immadshahid\&theme=default\&hide_border=true)" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="45" title="NumPy" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="45" title="Pandas" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)" width="45" title="Scikit-learn" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg)" width="45" title="PyTorch" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg)" width="45" title="Jupyter" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="45" title="Matplotlib" />
 \</p>
+
+### 🤖 Artificial Intelligence & Backend Development
+
+\<p align="center">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg)" width="45" title="Flask" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)" width="45" title="FastAPI" />
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg)" width="45" title="Microsoft Azure" />
+\</p>
+
+**Areas of Interest:**
+
+- Large Language Models (LLMs)
+- Generative AI & Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Natural Language Processing (NLP)
+- AI Chatbots & Intelligent Assistants
+- Machine Learning Pipelines
+- AI-Powered Data Analytics
+
+### ☁️ Cloud, DevOps & Infrastructure
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,firebase,git,github,linux](https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,firebase,git,github,linux)" />
+\</p>
+
+**Technologies:** Docker, Kubernetes, Microsoft Azure, Google Cloud Platform, Firebase, Git, GitHub, Linux, Containerization & Cloud Deployment.
+
+### 🌐 Frontend & Mobile Development
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,react,bootstrap,html,css](https://skillicons.dev/icons?i=flutter,react,bootstrap,html,css)" />
+\</p>
+
+### 🧰 Development Tools & Platforms
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,kaggle,jupyter,github](https://skillicons.dev/icons?i=vscode,kaggle,jupyter,github)" />
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+A selection of my work across Machine Learning, Data Science, Generative AI, MLOps, and Software Development.
+
+### ☁️ MLOps & Machine Learning
+
+[**mlops-housing**](https://github.com/immadshahid/mlops-housing)
+
+A machine learning project focused on housing data and exploring end-to-end MLOps workflows.
+
+`Python` `Machine Learning` `MLOps`
+
+[**weather-mlops**](https://github.com/immadshahid/weather-mlops)
+
+A weather-focused machine learning project exploring predictive modeling and MLOps practices.
+
+`Python` `Machine Learning` `MLOps`
+
+### 📊 Data Science & Analytics
+
+[**LinkedIn-Messages-EDA**](https://github.com/immadshahid/LinkedIn-Messages-EDA)
+
+An exploratory data analysis project examining LinkedIn messaging data to uncover communication patterns and meaningful insights through data analysis and visualization.
+
+`Python` `Pandas` `EDA` `Data Visualization`
+
+### 🤖 Generative AI & Intelligent Applications
+
+[**IMPandaGPT**](https://github.com/immadshahid/IMPandaGPT)
+
+An AI-powered data analysis assistant that makes exploring datasets easier through natural-language interaction, powered by Azure GPT-4, Pandas, and Streamlit.
+
+`Python` `Azure OpenAI` `GPT-4` `Pandas` `Streamlit`
+
+[**Mansaibots**](https://mansaibots.com)
+
+An AI chatbot and knowledge assistant platform focused on building intelligent conversational experiences using Large Language Models and Retrieval-Augmented Generation (RAG).
+
+- Document-based question answering.
+- Knowledge retrieval and contextual conversations.
+- AI-powered website chatbots.
+- LLM integration and backend development.
+
+`LLMs` `RAG` `Generative AI` `FastAPI`
+
+**AI Data Analyst Assistant** *(In Progress)*
+
+An intelligent analytics platform designed to transform CSV and Excel datasets into actionable insights.
+
+- Automated data profiling and analysis.
+- Interactive charts and visualizations.
+- Natural-language data querying.
+- Trend identification and anomaly detection.
+- AI-generated analytical reports.
+
+`Python` `Pandas` `AI` `Data Analytics`
+
+### 🎧 Deep Learning & Recommendation Systems
+
+[**Music Recommendation System using PyTorch**](https://github.com/immadshahid/Music-Recommendation-System-using-PyTorch)
+
+A music recommendation project exploring audio features and machine learning-based recommendation techniques using PyTorch and Streamlit.
+
+`Python` `PyTorch` `Streamlit` `Recommendation Systems`
+
+### 🎮 Software Development
+
+[**Rush Hour Game**](https://github.com/immadshahid/rushhour)
+
+A console-based implementation of the classic Rush Hour puzzle game, developed in C++ using structured programming and problem-solving concepts.
+
+`C++` `Problem Solving` `Game Development`
+
+---
+
+## 📈 GitHub Statistics
+
+\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=immadshahid&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=immadshahid\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=immadshahid&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=immadshahid\&layout=compact\&theme=github_dark\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=immadshahid&theme=github-dark&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=immadshahid\&theme=github-dark\&hide_border=true)" /> \</p>
 
 ---
 
 ## ✍️ Writing & Content
 
-I enjoy sharing ideas and perspectives on Artificial Intelligence, education, technology, productivity, and the future of work.
+I enjoy sharing ideas, perspectives, and lessons about technology, education, personal growth, and the future of work.
 
-**Latest Article**
+📝 **Latest Article**
 
 ### [Pakistan's University System Is Failing Students](https://immadshahid.com/pakistani-universities-are-failing-their-students-heres-the-truth/)
 
-Exploring challenges in higher education, student experiences, and the need for a more practical and future-oriented education system.
+Exploring the challenges in higher education, student experiences, and the need for a more practical and future-oriented education system.
 
-🌐 [Visit my website and blog](https://immadshahid.com)
+🌐 **Explore more:** [immadshahid.com](https://immadshahid.com)
 
 ---
 
@@ -221,14 +196,14 @@ Exploring challenges in higher education, student experiences, and the need for 
 
 I'm always interested in connecting with developers, AI enthusiasts, entrepreneurs, and people building meaningful technology.
 
-\<p align="center">   \<a href="[https://immadshahid.com](https://immadshahid.com)">     \<img src="[https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/immadshahidpk](https://linkedin.com/in/immadshahidpk)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:immadshahid\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://immadshahid.com](https://immadshahid.com)">Website\</a> •   \<a href="[https://linkedin.com/in/immadshahidpk](https://linkedin.com/in/immadshahidpk)">LinkedIn\</a> •   \<a href="[https://www.instagram.com/immadshahid.ai](https://www.instagram.com/immadshahid.ai)">Instagram\</a> •   \<a href="mailto\:immadshahid\@gmail.com">Email\</a> \</p>
 
-\<p align="center">   \<b>Open to collaborations in AI, Machine Learning, Generative AI, MLOps, and Full-Stack Development.\</b> \</p>
+**Open to collaborations in:**
+
+`Artificial Intelligence` · `Machine Learning` · `Generative AI` · `RAG Systems` · `MLOps` · `Data Science` · `Full-Stack Development` · `EdTech`
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building. Learning. Innovating.\</i>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/HaroonSalim/HaroonSalim/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/HaroonSalim/HaroonSalim/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
+
+\<p align="center">   \<b>⭐ Thanks for visiting my profile!\</b>   \<br/>   \<i>Building, learning, and innovating — one project at a time.\</i> \</p>
