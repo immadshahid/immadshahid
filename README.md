@@ -2,21 +2,19 @@
 
 ### AI Engineer | Data Scientist | Full-Stack Developer | Tech Entrepreneur
 
-\<p align="center">
-&#x20; \<a href="[https://immadshahid.com](https://immadshahid.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-immadshahid.com-2563EB?style=flat-square&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-immadshahid.com-2563EB?style=flat-square\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/immadshahidpk](https://linkedin.com/in/immadshahidpk)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:immadshahid\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/immadshahid.ai](https://www.instagram.com/immadshahid.ai)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+# 👋 Hi, I'm Immad Shahid
 
+### AI Engineer | Data Scientist | Full-Stack Developer | Tech Entrepreneur
+
+<p align="center">
+  <a href="https://immadshahid.com">🌐 Portfolio</a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/immadshahidpk">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:immadshahid@gmail.com">Email</a>
+  &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/immadshahid.ai">Instagram</a>
+</p>
 ---
 
 ## 🧠 About Me
