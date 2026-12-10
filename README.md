@@ -2,10 +2,6 @@
 
 ### AI Engineer | Data Scientist | Full-Stack Developer | Tech Entrepreneur
 
-# 👋 Hi, I'm Immad Shahid
-
-### AI Engineer | Data Scientist | Full-Stack Developer | Tech Entrepreneur
-
 <p align="center">
   <a href="https://immadshahid.com">🌐 Portfolio</a>
   &nbsp; · &nbsp;
